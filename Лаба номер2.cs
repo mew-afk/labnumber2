@@ -1,4 +1,4 @@
-﻿ Console.WriteLine("Введите X:");
+﻿Console.WriteLine("Введите X:");
 double X = Convert.ToDouble(Console.ReadLine());
 Console.WriteLine("Введите Y:");
 double Y = Convert.ToDouble(Console.ReadLine());
